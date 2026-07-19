@@ -162,3 +162,4 @@ If you want next level polish, I can:
 * or convert this into a **portfolio-grade README (🔥 trending style)**
 
 [1]: https://laravel.com/docs/13.x/ai-sdk?utm_source=chatgpt.com "Laravel AI SDK | Laravel 13.x - The clean stack for Artisans and agents"
+# ai-chat-laravel-13
